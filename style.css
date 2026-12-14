@@ -618,3 +618,16 @@ html.is--vimeo-viewport-fullscreen body {
 }
 
 
+/* ----------------------- products slider (Swiper) ----------------------- */
+
+.swiper-btn {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.swiper-btn.swiper-button-disabled {
+  cursor: default;
+  pointer-events: none;
+  color: grey !important;
+}
