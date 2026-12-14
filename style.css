@@ -616,3 +616,18 @@ html.is--vimeo-viewport-fullscreen body {
   padding-bottom: max(12px, env(safe-area-inset-bottom));
   padding-left: max(12px, env(safe-area-inset-left));
 }
+
+
+/* ----------------------- products slider (Swiper) ----------------------- */
+
+.swiper-btn {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.swiper-btn.swiper-button-disabled {
+  cursor: default;
+  pointer-events: none;
+  color: grey !important;
+}
